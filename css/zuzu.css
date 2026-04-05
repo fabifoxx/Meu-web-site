@@ -1,0 +1,116 @@
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+
+
+body{ 
+    background-image: url(https://i.pinimg.com/originals/01/2e/aa/012eaafa32c7ac44307b52db5020d18e.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /*background-attachment: fixed;*/
+}
+.inicio{
+    text-align: center;
+    
+    border-radius: 15px;
+    color: rgb(249, 255, 171);
+    font-size: 120%;
+    font-family:'Times New Roman', Times, serif;}
+
+.lagrima{
+    align-items: center;
+    border-radius: 15%;
+    color: rgb(255, 10, 161);
+    font-size: 120%;
+    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Courier New', Courier, monospace;
+}
+h2{
+    text-align: center;
+}
+   
+ 
+
+
+h1{
+    background: linear-gradient(to right,#ff007b, #ffb9ca);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p{
+    background-color: rgba(255, 248, 220, 0.005);
+    border-radius: 20px;
+    color: rgb(109, 56, 255);
+    text-align: justify;
+    font-size: 20px;
+    outline: none;
+    text-indent: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.felicidade{
+    background-color: rgba(255, 255, 167, 0.444);
+}
+summary{
+    color: pink , #d87093;
+    font-family:'Courier New', Courier, monospace;
+    transition: 0.10s;
+   
+}
+
+.garotas{
+    background-image:url(https://i.pinimg.com/736x/65/98/6f/65986f018e138b7668cc33c3d02d1d57.jpg);
+    color: rgb(255, 141, 234);
+    font-size: 120%;
+    text-align: center;
+    border-radius: 15px;
+    align-items: center;
+    transition: 0.5s;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.imagem{
+    margin: 0.50ch;
+    font-family: 'Courier New', Courier, monospace;
+    color: #7500a0;
+    text-align: center;
+}
+.audio{
+    padding: 0.5ch;
+    margin: 0.5ch;
+    opacity: calc(20%);
+    outline: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.relogio{
+    margin: 0.5ch;
+    color: #ff3295;
+    font-size: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+button{
+    color: #d87093;
+    background: linear-gradient(pink, rgb(255, 255, 161) );
+    width: 10rem;
+    height: 4rem;
+    outline: none;
+    text-align: center;
+    border: 3px solid pink;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+    border-radius: 15px;
+}
+.quadrado{
+    outline: none;
+}
+    

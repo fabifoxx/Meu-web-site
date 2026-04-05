@@ -1,0 +1,31 @@
+h1{
+    text-align: center;
+    color: rgb(53, 223, 53);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 500%;
+    background-image: url(https://i.pinimg.com/736x/a6/5d/36/a65d36f0fcc6e7617afb54a182271cf5.jpg);
+    border-radius: 15px;
+    height: 50%;
+}
+body{
+    background:linear-gradient( rgb(134, 251, 134), rgb(252, 177, 190),rgb(255, 255, 157)
+    )
+}
+
+.galeria{
+    margin: 0.5em;
+    columns: 200px;
+    column-gap: 0.5em;
+}
+img{
+    width: 100%;
+    margin-bottom: 0.5em;
+    border-radius: 15px;
+    
+
+} 
+
+
+audio::-webkit-media-controls-panel{
+    background: linear-gradient(yellow, pink);
+}
